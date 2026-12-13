@@ -6,7 +6,7 @@
 
 <img align="right" width=200px alt="Unicorn" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif"/>
 
-I am a third-year **Information Technology** student, working part-time in data analytics and reporting at Frontier Towers Associates Philippines. I work on AI-assisted invoice data extraction and an Excel-to-CAD automation platform. My goal is a data engineering role.
+I am a third-year **Information Technology** student, working part-time in data analytics and reporting at Frontier Towers Associates Philippines. My goal is a data engineering role.
 - 📚 I'm currently learning ...
     - *Data engineering*
 - Outside tech, I enjoy socializing with friends, 🎮 playing video games, 🎵 listening to music, and I also love 🎹 playing musical instruments.
